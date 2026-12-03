@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PIC — Projetos Integradores de Competências | FCMSCSP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilo.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <div class="top-bar">
+        <div class="logo-wrapper">
+          <img
+            src="01.-Logo-Faculdade-Santa-Casa-SP-sem-fundo-castelo.webp"
+            alt="Faculdade de Ciências Médicas da Santa Casa de São Paulo"
+            onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';"
+          />
+          <div id="logoFallback" class="logo-fallback">
+            <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
+              <circle cx="18" cy="18" r="16" stroke="#006837" stroke-width="3.5"/>
+              <path d="M18 10V26M10 18H26" stroke="#006837" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+            <span>FACULDADE DE CIÊNCIAS MÉDICAS DA<br><strong>SANTA CASA DE SÃO PAULO</strong></span>
+          </div>
+        </div>
+        <span class="pill-course">Tecnologia em Análise e Desenvolvimento de Sistemas • Aplicações Web</span>
+      </div>
+
+      <div class="hero-content">
+        <h1>PIC — Projetos Integradores de Competências</h1>
+        <p class="subtitle">
+          Vitrine de soluções digitais desenvolvidas pelos estudantes da FCMSCSP integrando desenvolvimento web e necessidades reais das áreas de <strong>Psicologia</strong> e <strong>Nutrição</strong>.
+        </p>
+
+        <div class="advisors-box">
+          <span class="advisors-label">Orientação Docente</span>
+          <div class="advisors-list">
+            <span class="advisor-item">Prof. Ismar Frango <span class="advisor-tag">Tecnologia / ADS</span></span>
+            <span class="advisor-item">Prof. Roosevelt Vilar <span class="advisor-tag">Psicologia</span></span>
+            <span class="advisor-item">Profa. Daniella Moreira <span class="advisor-tag">Nutrição</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="controls-section">
+    <div class="container">
+      <div class="controls-card">
+        <div class="filter-group" role="tablist" aria-label="Filtrar projetos por categoria">
+          <button type="button" class="filter-btn active" data-filter="todos">Todos os Projetos (10)</button>
+          <button type="button" class="filter-btn" data-filter="Psicologia">🧠 Psicologia (6)</button>
+          <button type="button" class="filter-btn" data-filter="Nutrição">🥗 Nutrição (4)</button>
+          <button type="button" class="filter-btn" data-filter="codigo">💻 Apenas Código-fonte (2)</button>
+        </div>
+
+        <div class="search-box">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Buscar projeto ou integrante..."
+            aria-label="Buscar projeto ou integrante"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="results-meta">
+        <span id="resultsCount">Carregando projetos...</span>
+        <span>FCMSCSP • Projetos Integradores</span>
+      </div>
+
+      <div id="projectsGrid" class="projects-grid"></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong>Faculdade de Ciências Médicas da Santa Casa de São Paulo (FCMSCSP)</strong><br />
+        PIC — Projetos Integradores de Competências • Aplicações Web
+      </div>
+      <div>
+        Orientação: Profs. Ismar Frango, Roosevelt Vilar (Psi) e Daniella Moreira (Nutri)
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
